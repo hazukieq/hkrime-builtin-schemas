@@ -9,7 +9,7 @@ All files in this repository are strictly audited to exclude personal user dicti
 | Schema ID | Name | Paradigm | Shared Dict (`.hkdict`) | Shared UserDB (`.hkudb`) |
 |---|---|---|---|---|
 | `hakka` | 高峰客语 | phonology | `hakka` | `hakka` |
-| `hakka_general` | 高峰客语·通用 | phonology | `hakka` (shared) | `hakka` (shared) |
+| `hakka_tone` | 高峰客语·带调 | phonology | `hakka_tone` | `hakka` (shared) |
 | `rime_ice` | 雾凇拼音 | phonology | `rime_ice` | `rime_ice` |
 | `double_pinyin_flypy` | 小鹤双拼 | double_pinyin | `rime_ice` (shared) | `rime_ice` (shared) |
 | `wubi86` | 五笔86 | table | `wubi86` | `wubi86` |

@@ -1,13 +1,12 @@
 [schema]
-id = "hakka_general"
-name = "高峰客语·通用"
-version = "2.0.0"
+id = "hakka_tone"
+name = "高峰客语·带调（测试）"
+version = "1.0.0"
 author = ["叶月绘梨依", "Uncle光"]
-description = "通用语优先的高峰客家话音码方案（支持 12 键 / 26 键，普通话长句优化）"
+description = "高峰客家话 26 键带声调测试方案（仅用 ā á ǎ à，独立韵标首字母，入声标前元音）"
 script = "hans"
 paradigm = "phonology"
-layouts = ["12key", "qwerty", "physic"]
-default_layout = "hakka_12key"
+layouts = ["qwerty", "physic"]
 
 [phonology]
 multigraph_initials = ["th", "nz", "ng"]
@@ -23,17 +22,26 @@ abbrev_mode = "initial"
 abbrev_include_zero_vowels = false
 ignore_unused_alpha = true
 
+tones = ["1", "2", "3", "4"]
+tone_optional = true
+tone_default_trigger = ";"
+tone_mark_mode = "vowel"
+tone_vowel_priority = ["a", "o", "e", "i", "u"]
+tone_iu_ui_mark_last = true
+tone_syllabic_mark = "first"
+tone_diacritics = { "1" = "\u0304", "2" = "\u0301", "3" = "\u030C", "4" = "\u0300" }
+tone_display = { "1" = "¹", "2" = "²", "3" = "³", "4" = "⁴" }
+
 [lexicon]
-dict_name = "hakka"
+dict_name = "hakka_tone"
+user_dict_name = "hakka"
 sources = [
-  { file = "hakka_chars.tsv", tier = "core" },
-  { file = "hakka_words.tsv", tier = "dialect" },
+  { file = "hakka_tone_chars.tsv", tier = "core" },
+  { file = "hakka_tone_words.tsv", tier = "dialect" },
   { file = "hakka_general.tsv", tier = "ext" },
 ]
 user_dict = true
-user_dict_name = "hakka"
 sentence = true
-max_homophones = 24
 grammar_models = ["zh-hans.klm"]
 neural_model = "zh-hans_tlm.bin"
 neural_lang_id = 0
