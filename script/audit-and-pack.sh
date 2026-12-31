@@ -37,10 +37,15 @@ for sub in ("schemas", "dicts", "conv", "assoc"):
                         errors.append(f"Sensitive pattern ({name}) in {rel}:{lineno}")
                 if sub == "dicts":
                     parts = s.split("\t")
+                    if rel.endswith("_gloss.tsv"):
+                        if len(parts) < 2 or not parts[0] or (not parts[1] and (len(parts) < 3 or not parts[2])):
+                            errors.append(f"Malformed gloss TSV entry in {rel}:{lineno}")
+                            continue
+                        continue
                     if len(parts) < 2 or not parts[0] or not parts[1]:
                         errors.append(f"Malformed TSV entry in {rel}:{lineno}")
                         continue
-                    k = (parts[0], parts[1])
+                    k = (parts[0], parts[1], parts[3], parts[4]) if len(parts) >= 5 else (parts[0], parts[1])
                     if k in seen:
                         errors.append(f"Duplicate entry in {rel}:{lineno}: {k}")
                     seen.add(k)
