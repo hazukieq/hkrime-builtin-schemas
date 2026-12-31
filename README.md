@@ -28,6 +28,25 @@ Optional language packs not bundled into the default core tarball:
 | `extra/kor` | `korean` | 한국어 (두벌식) | 2-beolsik Hangul composer (`composer = "hangul"`) + starter Hangul/Hanja lexicon |
 | `extra/viet` | `vietnamese` | Tiếng Việt (Telex) | Vietnamese Telex composer (`composer = "telex"`) + starter Hán-Việt lexicon |
 
+## Directory Layout
+
+```text
+schemas/                 # 9 built-in core schemas (*.toml)
+dicts/
+  hakka_dicts/           # Gaofeng Hakka lexicons (chars, words, general, tone)
+  cn_dicts/              # Mandarin (rime_ice / double_pinyin_flypy) lexicons
+  english_us.tsv         # English (US) lexicon + english_us_gloss.tsv (IPA)
+  en.tsv                 # Chinese-English mixed input lexicon
+  wubi86.tsv, stroke.tsv, radical_pinyin.tsv, ipa_yunlong.tsv
+conv/                    # Native Simplified/Traditional conversion tables
+assoc/                   # Emoji / kaomoji / next-word association tables
+extra/                   # Optional language packs (not in default core tarball)
+  jp/                    # Japanese (Romaji/Kana tables; full Mozc dict in hkrime-model)
+  kor/                   # Korean 2-beolsik (Hangul composer + starter Hanja dict)
+  viet/                  # Vietnamese Telex (Telex composer + starter Hán-Việt dict)
+scoring_profile.toml     # Shared decoder scoring hyperparameters
+```
+
 ## Audit & Package
 
 ```bash
