@@ -1,0 +1,38 @@
+# Korean 2-beolsik (두벌식 / Dubeolsik) standard keyboard mapping
+# Consonants (Left hand)
+q	ㅂ
+w	ㅈ
+e	ㄷ
+r	ㄱ
+t	ㅅ
+a	ㅁ
+s	ㄴ
+d	ㅇ
+f	ㄹ
+g	ㅎ
+z	ㅋ
+x	ㅌ
+c	ㅊ
+v	ㅍ
+# Tense consonants (Shift + Left hand top row)
+Q	ㅃ
+W	ㅉ
+E	ㄸ
+R	ㄲ
+T	ㅆ
+# Vowels (Right hand)
+y	ㅛ
+u	ㅕ
+i	ㅑ
+o	ㅐ
+p	ㅔ
+h	ㅗ
+j	ㅓ
+k	ㅏ
+l	ㅣ
+b	ㅠ
+n	ㅜ
+m	ㅡ
+# Shift vowels
+O	ㅒ
+P	ㅖ

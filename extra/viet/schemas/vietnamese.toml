@@ -1,0 +1,23 @@
+[schema]
+id = "vietnamese"
+name = "Tiếng Việt (Telex)"
+version = "0.1.0"
+author = ["hkrime"]
+description = "越南语 Telex 测试方案，支持元音变音、đ、uow→ươ、声调后置回溯、双按还原与常用汉越词转换"
+script = "vi"
+paradigm = "phonology"
+layouts = ["qwerty", "physic"]
+
+[transliteration]
+table = "translit/vi_telex.tsv"
+alphabet = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"
+case_sensitive = true
+composer = "telex"
+primary_script_first = true
+
+[lexicon]
+sources = [
+  { file = "vi_dicts/words.tsv", tier = "core" },
+]
+user_dict = true
+sentence = false

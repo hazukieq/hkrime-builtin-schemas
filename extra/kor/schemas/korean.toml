@@ -1,0 +1,23 @@
+[schema]
+id = "korean"
+name = "한국어 (두벌식)"
+version = "0.1.0"
+author = ["hkrime"]
+description = "韩语二套式（두벌식 / Dubeolsik）测试方案，支持韩文字母实时组合、도깨비불 连缀、字母级退格与常用汉字转换"
+script = "ko"
+paradigm = "phonology"
+layouts = ["qwerty", "physic"]
+
+[transliteration]
+table = "translit/ko_2beolsik.tsv"
+alphabet = "abcdefghijklmnopqrstuvwxyzQWERTOP"
+case_sensitive = true
+composer = "hangul"
+primary_script_first = true
+
+[lexicon]
+sources = [
+  { file = "ko_dicts/words.tsv", tier = "core" },
+]
+user_dict = true
+sentence = false
