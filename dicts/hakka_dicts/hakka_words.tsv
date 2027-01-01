@@ -1010,7 +1010,6 @@
 浆糊	ziong fu	25000
 对子	dui zu	25000
 掞滟逸	jam jam jat	25000
-挼滟逸	nui jam jat	25000
 纸鹞	zi jau	25000
 风筝	fung zang	25000
 纸鸢	zi jon	25000
@@ -1363,7 +1362,6 @@
 甩手	fit siu	25000
 叉紧手	ca gin siu	25000
 紧手	gin siu	25000
-敲紧手	kau gin siu	25000
 骨凿	gut cok	25000
 刮凿	gat cok	25000
 揞紧	qem gin	25000
@@ -1381,7 +1379,6 @@
 颤脚	tan giok	25000
 紧係颤	gin he tan	25000
 嘢嘢曳曳	je je je je	25000
-四边磷	thi ben lin	25000
 行来行去	hang loi hang si	25000
 慢摸	man mo	25000
 行开	hang hoi	25000
@@ -1456,7 +1453,6 @@
 整齐	zin ce	25000
 权形	ken sin	25000
 听讲	tang gong	25000
-只管	zi gon	25000
 欣贤	sun sen	25000
 旬瑄	sun sen	25000
 做生	zo thang	25000
@@ -1466,9 +1462,6 @@
 谵憎	zam zen	25000
 莫做声	muk zo sang	25000
 高悭	gau gan	25000
-巧嘻	kiau si	25000
-慊许	kiap si	25000
-业侕	nziap nzie	25000
 棒颈	bang giang	25000
 肥嗨肭肭矣	pui hai nep nep qe	25000
 闹热	nau nziet	25000
@@ -1479,18 +1472,14 @@
 止止管管	zi zi gon gon	25000
 皑板	ngoi ban	25000
 痴痴啐啐	ci ci cut cut	25000
-好逞	hau sin	25000
 恶教	qok gau	25000
 怄斗	qeu deu	25000
 真架得	zin ga det	25000
 发恇	bot kong	25000
-咛逞	nen sin	25000
 咁逞	gam sin	25000
 好搞	hau gau	25000
 伢攰	nga kioi	25000
 不啲攰	but dit kioi	25000
-一方长	jit pang cong	25000
-一𨂾长	jit nam cong	25000
 一抓	jit za	25000
 一堀	jit kut	25000
 一督	jit duk	25000
@@ -4451,7 +4440,6 @@
 灯罩	den zau	25000
 黄腊	vong lap	25000
 秤星	cin thin	25000
-称盘	cin pan	25000
 秤钩	cin geu	25000
 秤砣索	cin to thok	25000
 锁头	tho teu	25000
@@ -5210,7 +5198,6 @@
 啜㜣	nziot nen	25000
 喉咙响	heu lung song	25000
 吹嘒嘒	cui fe fe	25000
-打餩䐨	da qet duk	25000
 偷看	teu kon	25000
 开眼	hoi ngan	25000
 瞄准	miau zun	25000
@@ -5427,7 +5414,6 @@
 乱东东	lon dung dung	25000
 难看	nan kon	25000
 娇痴痴	giau ci ci	25000
-𢫦手	kai siu	25000
 聪明	cung min	25000
 直爽	cit thong	25000
 老实	lau sit	25000
@@ -5435,7 +5421,6 @@
 顽皮	ngan pi	25000
 调皮	tiau pi	25000
 糊涂	fu tu	25000
-婗婗岩岩	nge nge ngam ngam	25000
 多嘴	do zoi	25000
 骄傲	giau ngau	25000
 大胆	tai dam	25000
@@ -5490,7 +5475,6 @@
 有分寸	jiu fun cun	25000
 合适	hap sit	25000
 啱着	ngam zok	25000
-咁逞	gan sin	25000
 顶瘾	din jin	25000
 好嫽	hau liau	25000
 软痛	nzion tung	25000
@@ -5640,3 +5624,339 @@ QQ好友	kiu kiu hau jiu	150000
 酷狗音乐	kuk geu jim lok	25000
 穿越火线	con nziap fo then	25000
 穿越火线	con jet fo then	150000
+冰雹	ben pau	5000
+阵雨	cin ji	5000
+日头烈	nzit teu lat	5000
+窝冲	vo cung	5000
+地勒	ti lak	5000
+河坜	ho lak	5000
+坜儿	lak r	5000
+河坜唇	ho lak sun	5000
+水函窿	sui ham lung	5000
+浣水	me sui	5000
+塘迣	tong ce	5000
+圂水	vun sui	5000
+泥浆	nai ciong	5000
+火覃煤	fo tam moi	5000
+督底	duk dai	5000
+知背	di boi	5000
+田唇	ten sun	5000
+今娜	gim na	5000
+今娜下儿	gim na han r	5000
+灶孊儿上天	zau meng r song ten	5000
+灶孊儿转	zau meng r zon	5000
+日合夜	nzit gap ja	5000
+挟牛屎	gap nziu si	5000
+挟猪屎	gap zu si	5000
+水獭	sui tat	5000
+兔儿	tun r	5000
+鹧鸪儿	za gun r	5000
+画眉儿	fa min r	5000
+飞鼠	fui cun	5000
+盐蛇儿	jam san r	5000
+羊页儿	jong jap r	5000
+黄蛰	vong cat	5000
+鼻齉蜂	pi nung fung	5000
+志炸虫	zi za cung	5000
+鸡支	gai zi	5000
+蛤𧊅儿	gep gai r	5000
+念𧊅儿	nziam gai r	5000
+鲤公	li gung	5000
+弯鱼	van ngh	5000
+鸡记	gai gi	5000
+鸡肾	gai kin	5000
+蚕咧	cam le	5000
+猪儿	zun r	5000
+赖菢鸡	lai pu gai	5000
+山笑	than thiau	5000
+树卡	su ka	5000
+树垢	su geu	5000
+果儿	gon r	5000
+梨儿果	ling r go	5000
+碌碡果	luk puk go	5000
+鲁箕	lu gi	5000
+大捏竹	tai net zuk	5000
+细捏竹	the net zuk	5000
+胖谷	pang guk	5000
+禾垢	vo geu	5000
+荷兰豆	nga lan teu	5000
+蕃茄	fan kio	5000
+蟹瓜	hai ga	5000
+捏心菜	net thim coi	5000
+芫荽	jen thui	5000
+红瓤瓜	fung nong ga	5000
+雕儿薯	diau r su	5000
+马荠儿	ma cing r	5000
+葫芦儿	fu lun r	5000
+瓜米儿	ga ming r	5000
+姜冗	giong nziung	5000
+咸卜	ham pet	5000
+嚗果	bak go	5000
+爆芽郎	bau nga long	5000
+灯勾簕	den geu net	5000
+甘果儿	gam gon r	5000
+杉树簕	cam su net	5000
+桑树果儿	thong su gon r	5000
+簕梗	net gang	5000
+万寿果	van siu go	5000
+鸡毛燕	gai mau jen	5000
+眼颞毛	ngan nziap mau	5000
+上高颔	song gau ngam	5000
+下背颔	ha boi ngam	5000
+下耙	ha pa	5000
+背囊	boi nong	5000
+手踭䐨	siu zang duk	5000
+手尾指儿	siu mui zing r	5000
+手崽儿	siu zeng r	5000
+手桠	siu qa	5000
+脚踭䐨	giok zang duk	5000
+尿泡	nziau piau	5000
+掩肋骨	jam thak gut	5000
+鼻膿	pi nung	5000
+阿婆	qa po	5000
+爷哀	ja qoi	5000
+后来哀	heu loi qoi	5000
+伯㜷	bak me	5000
+姑爷儿	gu jan r	5000
+阿姨儿	qa jng r	5000
+大姨丈	tai ji cong	5000
+姨丈	ji cong	5000
+舅㜷	kiu me	5000
+丈年佬	cong nzien lau	5000
+丈年婆	cong nzien po	5000
+契哀	ke qoi	5000
+和尚	vo song	5000
+亲家哀	cin ga qoi	5000
+阿㜷家	qa me ka	5000
+老孊儿	lau meng r	5000
+做生理嘅人	zo then li ge nzin	5000
+掌牛阿僬儿	zong nziu qa ziau r	5000
+发癫佬	bot den lau	5000
+发癫嫲	bot den ma	5000
+烟通	jen tung	5000
+雕儿窦	diau r deu	5000
+檐鸡	jam gai	5000
+作栋	zok dung	5000
+门闩	mun con	5000
+门闩棍	mun con gun	5000
+桄窗	gong cung	5000
+车灵	ca lin	5000
+軨儿	leng r	5000
+拖笼	to lung	5000
+禾寮	vo liau	5000
+茅掄屋	mau lem quk	5000
+褂儿	gan r	5000
+纽扣	neu keu	5000
+衫纽	tham neu	5000
+裤囊	fu nong	5000
+开囊裤	hoi nong fu	5000
+木屐	muk kiap	5000
+蚊帐	min zong	5000
+戒指儿	gai zing r	5000
+发簪	fat zang	5000
+手轭	siu qak	5000
+银浸	nziun zim	5000
+屐鞋	giap hai	5000
+帽掩	mau jam	5000
+灰搪	foi tong	5000
+柠罂	nen qang	5000
+桶箍	tung keu	5000
+桶䐨	tung duk	5000
+箩盖	lo goi	5000
+禾拼	vo piang	5000
+砧板	zen ban	5000
+椅儿	jng r	5000
+竹椅儿	zuk jng r	5000
+秤盘	cin pan	5000
+牛嘴篓	nziu zoi lui	5000
+明床板	min cong ban	5000
+明床栏	min cong lan	5000
+蚊帐竹	min zong zuk	5000
+蚊帐钩	min zong geu	5000
+刀崽儿	dau zeng r	5000
+火煴棚	fo vun pang	5000
+灰摥	foi pai	5000
+谷耙	guk ka	5000
+趟耙	tong pa	5000
+趟儿	tong r	5000
+大趟耙	tai tong pa	5000
+手扶儿	siu fun r	5000
+钠儿	nap r	5000
+扳桶	pan tung	5000
+担边	dam ben	5000
+粪箕	bun gi	5000
+碓陷	doi ham	5000
+舂陷	zung ham	5000
+舂陷棍	zung ham gun	5000
+曳筒	je tung	5000
+曳鼓儿	je gun r	5000
+虾挂儿	ha gak r	5000
+扁擸	ben lap	5000
+扯筒	ci tung	5000
+手斧儿	siu bun r	5000
+锯夹	gi giap	5000
+顶指儿	din zin r	5000
+挪刀石	no dau sak	5000
+蛇夹	sa giap	5000
+㧡担	kai dam	5000
+攞耙	la pa	5000
+印儿	jang r	5000
+古儿	gun r	5000
+牌儿	peng r	5000
+扳滟逸	nui jam jat	5000
+下羹水	ha gang sui	5000
+带有身嘅奔娘嫲	dai jiu sin ge bun nziong ma	5000
+金元宝	gim jen bau	5000
+灶孊儿	zau meng r	5000
+骑火钵	kia fo bat	5000
+黄某	vong meu	5000
+福禄	buk luk	5000
+怒肉	nu nziuk	5000
+扯眼	ca ngan	5000
+打雕眼	da diau ngan	5000
+薄米	pok mi	5000
+糖完	tong van	5000
+賸饭	jin fan	5000
+粉肠	fun tong	5000
+小肚儿	thiau dun r	5000
+肚胈豺	du pat thai	5000
+革命	gak min	5000
+错误	cok mu	5000
+甲伙	gap fo	5000
+好生理	hau then li	5000
+秤尾缺	cin mui get	5000
+笔蹋	bit tap	5000
+肄业	thi nziap	5000
+一捺	jit nat	5000
+一划	jit vak	5000
+方框旁	fong kang pong	5000
+踢鸡毛燕儿	tiak gai mau jen r	5000
+扚榄角核	dek lam gok fut	5000
+搒掹	bang man	5000
+辗铁圈	len tet ken	5000
+教杰落	gau ket lok	5000
+唧筒儿	bak tung r	5000
+影相	jang thiang	5000
+老师	lau thai	5000
+挭马脚	kang ma giok	5000
+拥卒	qung zut	5000
+卒过河当车使	zut go ho dong gi thu	5000
+打牌儿	da peng r	5000
+嫲儿	man r	5000
+蔑䐨	met duk	5000
+落暮	la ma	5000
+披披散	pia pia than	5000
+揩倒	kai dau	5000
+沉底	cim dai	5000
+颠倒	diam dau	5000
+殁绝绝	mut cet cet	5000
+揞湴	qam pan	5000
+褪壳	cun hok	5000
+褪皮	cun pi	5000
+褪皮	tun pi	5000
+走捞	zeu lau	5000
+菢窦	pu deu	5000
+到下儿	dau han r	5000
+大忘神	tai mong sin	5000
+发愁	bot theu	5000
+晾倒	long dau	5000
+头那晕	teu na fun	5000
+頟头	ngak teu	5000
+卜卦	buk ga	5000
+撤鬼	cet gui	5000
+笑哕哕	thiau ve ve	5000
+叫嘴	giau zoi	5000
+搬古儿	ban gun r	5000
+车大炮	ca tai pau	5000
+同你惗下儿	tung nzi nem han r	5000
+吮气	nziot si	5000
+吮㜣	nziot nen	5000
+打洽浪	da hap long	5000
+打哈秋	da hat ciu	5000
+打噎啄	da qet duk	5000
+核眼	fut ngan	5000
+巷身	hong sin	5000
+跌交	det gau	5000
+犁尿	lai nziau	5000
+盖地头	goi ti teu	5000
+摸暗摸	mia qam mo	5000
+歕乌灯	pun vu den	5000
+扳头揇颈	ban teu nam giang	5000
+接麻	ziak ma	5000
+挌死	gak thi	5000
+扣鸡	keu gai	5000
+挂蚊帐	gak min zong	5000
+放蚊帐	fong min zong	5000
+折被	zap pi	5000
+怼着灯	dui cok den	5000
+怼乌灯	dui vu den	5000
+去墟	si si	5000
+剁骨头	dok gut teu	5000
+冇着鞋	mau zok hai	5000
+罨火	qep fo	5000
+散墟	than si	5000
+上价	hong ga	5000
+整豺	zang thai	5000
+摒空	bin kung	5000
+好得係你	hau det he nzi	5000
+踎监	meu gam	5000
+拉平	lai piang	5000
+头搭搭	teu dap dap	5000
+六六转	luk luk zon	5000
+怒嘴	nu zoi	5000
+烂叫	lan giau	5000
+拂手	fit siu	5000
+捁紧手	kau gin siu	5000
+摒凳	bin den	5000
+喐喐动	nzit nak tung	5000
+喐喐动	nzit nuk tung	5000
+四边跉	thi ben lin	5000
+嘢呭	je se	5000
+唰鼻膿	sot pi nung	5000
+缠巷身	cen hong sin	5000
+番生	fan thang	5000
+号召	hau cau	5000
+压迫	qat bit	5000
+掂倒	diam dau	5000
+精啩	zin gak	5000
+焗气	kuk si	5000
+襟使	kin thu	5000
+冇心	meu thim	5000
+细儿	theng r	5000
+只赶	zi gon	5000
+㧡手	kai siu	5000
+唲唲吟吟	nge nge ngam ngam	5000
+交间	gau gan	5000
+巧喜	kiau si	5000
+慊喜	kiap si	5000
+业侕	nziap nzie	5000
+搒颈	bang giang	5000
+底得	dai det	5000
+拨烂	bat lan	5000
+只只赶赶	zi zi gon gon	5000
+呆板	ngoi ban	5000
+好兴	hau sin	5000
+猛吭	mang kang	5000
+发狂	bot kong	5000
+佇兴	nen sin	5000
+咁兴	gan sin	5000
+偌痎	nga hoi	5000
+不啲痎	but dit hoi	5000
+涉舐眼	sap se ngan	5000
+佟有咁狼	dung jiu gan long	5000
+一搒长	jit pang cong	5000
+一揇长	jit nam cong	5000
+嚿儿	kut r	5000
+路儿	lun r	5000
+搭儿	dap r	5000
+下儿	han r	5000
+汝人	nzian r	5000
+渠人	gian r	5000
+人家	nzin ga	5000
+渠人两只人	gian r liong zak nzin	5000
+咁样	gan nziong	5000
+耐日	nai nzit	5000
+不啲	but dit	5000
+正啲儿	zang dit r	5000
+傍尾	bon mui	5000
+但是	tan si	5000
